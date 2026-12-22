@@ -1,0 +1,49 @@
+backpack
+banner
+bench
+bookshelf
+box
+bulletin board
+cabinet
+ceiling
+ceiling light
+chair
+clock
+column
+couch
+counter
+curtain
+desk
+display screen
+door
+door handle
+elevator
+exit sign
+fire alarm
+fire extinguisher
+floor
+glass door
+handrail
+lamp
+light switch
+logo
+monitor
+person
+pillar
+plant
+poster
+radiator
+reception desk
+recycling bin
+shelf
+sign
+stairs
+stool
+table
+trash can
+tv
+vending machine
+vent
+wall
+water fountain
+window
